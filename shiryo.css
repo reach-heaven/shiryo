@@ -1,0 +1,64 @@
+.borda {
+  margin: 40px;
+  padding: 40px;
+  background-color: black;
+}
+
+img {
+  margin: auto;
+  padding: auto;
+  display: block;
+  height: 300px;
+}
+
+.texto {
+  color: rgb(255, 255, 255);
+  margin: 50px auto 20px;
+  padding: 20px;
+  font-size: 12px;
+  font-family: "Quicksand", sans-serif;
+  text-align: justify;
+  border: white;
+  border-style: dashed;
+  border-width: 0px 1px 0px 0px;
+}
+
+.texto::first-letter {
+  font-family: "Fleur De Leah", seriff;
+  font-size: 46px;
+  line-height: 1px;
+  border: white;
+  border-width: 0px 0px 0px 1px;
+  margin: 0 3px;
+  border-style: dashed;
+  padding: 28px 22px 26px 8px;
+  color: rgb(255, 255, 255);
+  float: left;
+}
+
+.notas {
+  color: white;
+  margin: auto;
+}
+
+summary {
+  list-style-type: none;
+  width: 0;
+  margin: 0 80%;
+color: white;
+font-family:"Quicksand";
+font-size: 20px;
+}
+
+summary::first-letter {
+font-family: "fleur de leah", seriff;
+font-size: 46px;
+padding: 4px;
+}
+
+
+details {
+ width: 500px;
+ margin: 0 auto;
+ font-family: "Quicksand", sans-serif;  
+}
