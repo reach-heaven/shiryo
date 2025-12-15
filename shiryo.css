@@ -15,7 +15,7 @@
   color: rgb(255, 255, 255);
   margin: 50px auto 20px;
   padding: 20px;
-  font-size: 12px;
+  font-size: 14px;
   font-family: "Quicksand", sans-serif;
   text-align: justify;
   border: white;
@@ -62,3 +62,4 @@ details {
  margin: 0 auto;
  font-family: "Quicksand", sans-serif;  
 }
+
